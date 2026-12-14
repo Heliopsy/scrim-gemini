@@ -1,0 +1,12 @@
+version = 1
+SPDX-PackageName = "scrim-gemini"
+SPDX-PackageSupplier = "Heliopsy"
+SPDX-PackageDownloadLocation = "https://github.com/Heliopsy/scrim-gemini"
+
+# The extension is part of scrim (integrations/gemini-extension in
+# https://github.com/Heliopsy/scrim) and is under scrim's licence.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Heliopsy"
+SPDX-License-Identifier = "AGPL-3.0-only"

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug in scrim or this extension
+    url: https://github.com/Heliopsy/scrim/issues
+    about: The extension is developed in the scrim repository (integrations/gemini-extension). File bugs there.
+  - name: Security vulnerability
+    url: https://github.com/Heliopsy/scrim/blob/main/SECURITY.md
+    about: Report security issues privately as scrim's policy describes, never as a public issue.
