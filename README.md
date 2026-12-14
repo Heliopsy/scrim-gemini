@@ -10,10 +10,10 @@ redaction.
 ## Install
 
 The extension needs the `scrim` binary on `PATH` and a running scrim (`scrim install --user`); see
-scrim's [install guide](https://github.com/Heliopsy/scrim/blob/main/docs/install.md). It needs a
-scrim release with `scrim mcp --plugin` and `scrim hooks run --plugin`, which scrim 3.1.0 does not
-have yet; the first release that does will be the first tagged release here. With an older binary,
-or none, the hook lets every call through and the session starts with a notice saying why.
+scrim's [install guide](https://github.com/Heliopsy/scrim/blob/main/docs/install.md). It needs
+scrim 3.2.0 or later, the first release with `scrim mcp --plugin` and `scrim hooks run --plugin`.
+With an older binary, or none, the hook lets every call through and the session starts with a
+notice saying why.
 
 ```sh
 gemini extensions install https://github.com/Heliopsy/scrim-gemini
